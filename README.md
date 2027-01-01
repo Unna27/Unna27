@@ -18,4 +18,4 @@ Currently exploring distributed systems, cloud-native architectures, and practic
 I believe in continuous learning, writing maintainable code, and building software that solves real-world problems.
 
 📍 Based in Germany | Open to interesting software engineering opportunities.
---->
+
